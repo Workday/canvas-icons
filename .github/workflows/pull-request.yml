@@ -50,6 +50,10 @@ jobs:
         run: |
           echo "last_commit_message=$(git log -1 --pretty=%s)" >> "$GITHUB_OUTPUT"
 
+      - name: Build project
+        shell: bash
+        run: yarn build
+
       - name: Cypress run
         uses: cypress-io/github-action@fa4a118725a8f001170d49631ea89e5d66fee626 # v7.4.1
         with:
