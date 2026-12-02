@@ -1,5 +1,21 @@
 # @workday/canvas-system-icons-web
 
+## 5.3.0
+
+### Minor Changes
+
+- ### Components
+  - chore: Fix codeowner file ([@RayRedGoose](https://github.com/RayRedGoose))
+  - chore: Update changelog text for release ([@](https://github.com/))
+
+  ### Icons
+  - feat(system): Add new system icons to cover expressive icons deprecation
+    ([#60](https://github.com/Workday/canvas-icons/pull/60))
+    ([@RayRedGoose](https://github.com/RayRedGoose)) Added 21 new icons to cover deprecation of
+    expressive icons: atom, office chair, comment question, recycle, handshake, connection,
+    certificate, document card, newspaper, webpage code, mountains, paw, microscope, scroll,
+    balloon, electric plug, lightbulb on, tooth, apple, band-aid, shield.
+
 ## 5.2.0
 
 ### Minor Changes
@@ -9,12 +25,12 @@
     ([@RayRedGoose](https://github.com/RayRedGoose))
 
   ### System Icons
-  - feat: Add new system icons to support teams ([#55](https://github.com/Workday/canvas-icons/pull/55))
-    ([@RayRedGoose](https://github.com/RayRedGoose)) 
-    New system icons has been added to the package: `comment sana fill`, `exclamation triangle fill`, 
-    `info fill`, `moon fill`, `shield check fill`, `star fill`, `sun fill`, `rewind`, `rewind small`, 
-    `fast forward`, `fast forward small`, `notifications strikethrough`, `car front`. Updated style for 
-    `car` and `chevron right` icons.
+  - feat: Add new system icons to support teams
+    ([#55](https://github.com/Workday/canvas-icons/pull/55))
+    ([@RayRedGoose](https://github.com/RayRedGoose)) New system icons has been added to the package:
+    `comment sana fill`, `exclamation triangle fill`, `info fill`, `moon fill`, `shield check fill`,
+    `star fill`, `sun fill`, `rewind`, `rewind small`, `fast forward`, `fast forward small`,
+    `notifications strikethrough`, `car front`. Updated style for `car` and `chevron right` icons.
 
 ## 5.1.0
 
