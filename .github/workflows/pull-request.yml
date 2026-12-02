@@ -50,11 +50,28 @@ jobs:
         run: |
           echo "last_commit_message=$(git log -1 --pretty=%s)" >> "$GITHUB_OUTPUT"
 
+      - name: Build project
+        shell: bash
+        run: yarn build
+
+      - name: Start app
+        shell: bash
+        run: |
+          nohup yarn cy:app > vite.log 2>&1 &
+          for i in $(seq 1 60); do
+            if curl -sf -o /dev/null http://127.0.0.1:4173; then
+              echo "App is up after ${i}s"
+              exit 0
+            fi
+            sleep 1
+          done
+          echo "App did not start within 60s. Vite log:"
+          cat vite.log
+          exit 1
+
       - name: Cypress run
         uses: cypress-io/github-action@fa4a118725a8f001170d49631ea89e5d66fee626 # v7.4.1
         with:
-          start: yarn cy:app
-          wait-on: 'http://localhost:4173'
           record: true
           parallel: true
         env:

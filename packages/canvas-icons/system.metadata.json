@@ -308,6 +308,24 @@
   {
     "category": "Objects",
     "description": "",
+    "figmaName": "Apple",
+    "filename": "wd-icon-apple.svg",
+    "maintainer": "Canvas Design System Team",
+    "name": "apple",
+    "tags": [
+      "fruit",
+      "food",
+      "healthy",
+      "orchard",
+      "produce",
+      "snack",
+      "grocery",
+      "vegan"
+    ]
+  },
+  {
+    "category": "Objects",
+    "description": "",
     "figmaName": "Archive",
     "filename": "wd-icon-archive.svg",
     "maintainer": "Canvas Design System Team",
@@ -1147,6 +1165,25 @@
     ]
   },
   {
+    "category": "Objects",
+    "description": "",
+    "figmaName": "Atom",
+    "filename": "wd-icon-atom.svg",
+    "maintainer": "Canvas Design System Team",
+    "name": "atom",
+    "tags": [
+      "physics",
+      "molecule",
+      "science",
+      "nuclear",
+      "particle",
+      "chemistry",
+      "electron",
+      "nucleus",
+      "base"
+    ]
+  },
+  {
     "author": "",
     "category": "Data Stream",
     "description": "",
@@ -1432,6 +1469,44 @@
       "shopping",
       "shopper",
       "purchase"
+    ]
+  },
+  {
+    "category": "Objects",
+    "description": "",
+    "figmaName": "Balloon",
+    "filename": "wd-icon-balloon.svg",
+    "maintainer": "Canvas Design System Team",
+    "name": "balloon",
+    "tags": [
+      "celebration",
+      "party",
+      "birthday",
+      "air",
+      "inflate",
+      "festival",
+      "decoration",
+      "float",
+      "fun",
+      "kids"
+    ]
+  },
+  {
+    "category": "Objects",
+    "description": "",
+    "figmaName": "Band-Aid",
+    "filename": "wd-icon-band-aid.svg",
+    "maintainer": "Canvas Design System Team",
+    "name": "band-aid",
+    "tags": [
+      "first aid",
+      "bandage",
+      "injury",
+      "medical",
+      "plaster",
+      "wound",
+      "cut",
+      "healing"
     ]
   },
   {
@@ -3611,6 +3686,24 @@
     ]
   },
   {
+    "category": "Files & Docs",
+    "description": "",
+    "figmaName": "Certificate",
+    "filename": "wd-icon-certificate.svg",
+    "maintainer": "Canvas Design System Team",
+    "name": "certificate",
+    "tags": [
+      "award",
+      "diploma",
+      "credential",
+      "accreditation",
+      "achievement",
+      "license",
+      "honor",
+      "qualification"
+    ]
+  },
+  {
     "author": "",
     "category": "Notification",
     "description": "",
@@ -4850,6 +4943,24 @@
   {
     "category": "Core",
     "description": "",
+    "figmaName": "Comment Question",
+    "filename": "wd-icon-comment-question.svg",
+    "maintainer": "Canvas Design System Team",
+    "name": "comment-question",
+    "tags": [
+      "help",
+      "faq",
+      "support",
+      "query",
+      "inquiry",
+      "ask",
+      "feedback bubble",
+      "chat help"
+    ]
+  },
+  {
+    "category": "Core",
+    "description": "",
     "figmaName": "Comment Sana",
     "filename": "wd-icon-comment-sana.svg",
     "maintainer": "Canvas Design System Team",
@@ -5041,6 +5152,24 @@
       "preferences",
       "sound board",
       "configure"
+    ]
+  },
+  {
+    "category": "Core",
+    "description": "",
+    "figmaName": "Connection",
+    "filename": "wd-icon-connection.svg",
+    "maintainer": "Canvas Design System Team",
+    "name": "connection",
+    "tags": [
+      "link",
+      "network",
+      "chain",
+      "join",
+      "integration",
+      "relationship",
+      "linkage",
+      "attach"
     ]
   },
   {
@@ -5433,6 +5562,25 @@
       "split",
       "docs",
       "files"
+    ]
+  },
+  {
+    "category": "Files & Docs",
+    "description": "",
+    "figmaName": "Document Card",
+    "filename": "wd-icon-document-card.svg",
+    "maintainer": "Canvas Design System Team",
+    "name": "document-card",
+    "tags": [
+      "payment",
+      "credit card",
+      "card payment",
+      "debit card",
+      "billing",
+      "checkout",
+      "purchase",
+      "transaction",
+      "invoice"
     ]
   },
   {
@@ -6209,6 +6357,24 @@
       "artificial",
       "intelligence",
       "Generate"
+    ]
+  },
+  {
+    "category": "Objects",
+    "description": "",
+    "figmaName": "Electric Plug",
+    "filename": "wd-icon-electric-plug.svg",
+    "maintainer": "Canvas Design System Team",
+    "name": "electric-plug",
+    "tags": [
+      "power",
+      "socket",
+      "outlet",
+      "charger",
+      "energy",
+      "electricity",
+      "adapter",
+      "plug in"
     ]
   },
   {
@@ -7416,6 +7582,24 @@
     ]
   },
   {
+    "category": "People",
+    "description": "",
+    "figmaName": "Handshake",
+    "filename": "wd-icon-handshake.svg",
+    "maintainer": "Canvas Design System Team",
+    "name": "handshake",
+    "tags": [
+      "agreement",
+      "deal",
+      "partnership",
+      "collaboration",
+      "greeting",
+      "contract",
+      "shake hands",
+      "cooperation"
+    ]
+  },
+  {
     "author": "",
     "category": "Core",
     "description": "",
@@ -8370,6 +8554,25 @@
     ]
   },
   {
+    "category": "Objects",
+    "description": "",
+    "figmaName": "Lightbulb On",
+    "filename": "wd-icon-lightbulb-on.svg",
+    "maintainer": "Canvas Design System Team",
+    "name": "lightbulb-on",
+    "tags": [
+      "idea",
+      "insight",
+      "innovation",
+      "bright",
+      "illumination",
+      "inspiration",
+      "solution",
+      "tip",
+      "light"
+    ]
+  },
+  {
     "category": "Chart Visuals",
     "description": "",
     "figmaName": "Line Chart",
@@ -8924,6 +9127,24 @@
     ]
   },
   {
+    "category": "Objects",
+    "description": "",
+    "figmaName": "Microscope",
+    "filename": "wd-icon-microscope.svg",
+    "maintainer": "Canvas Design System Team",
+    "name": "microscope",
+    "tags": [
+      "lab",
+      "research",
+      "biology",
+      "magnification",
+      "examine",
+      "science",
+      "specimen",
+      "analysis"
+    ]
+  },
+  {
     "author": "",
     "category": "Core",
     "description": "",
@@ -9124,6 +9345,26 @@
     ]
   },
   {
+    "category": "Objects",
+    "description": "",
+    "figmaName": "Mountains",
+    "filename": "wd-icon-mountains.svg",
+    "maintainer": "Canvas Design System Team",
+    "name": "mountains",
+    "tags": [
+      "peaks",
+      "hiking",
+      "landscape",
+      "nature",
+      "outdoors",
+      "alpine",
+      "range",
+      "summit",
+      "goal",
+      "achievement"
+    ]
+  },
+  {
     "category": "Editor",
     "description": "",
     "figmaName": "Move Row Down",
@@ -9177,6 +9418,24 @@
       "close",
       "proximity",
       "close"
+    ]
+  },
+  {
+    "category": "Files & Docs",
+    "description": "",
+    "figmaName": "Newspaper",
+    "filename": "wd-icon-newspaper.svg",
+    "maintainer": "Canvas Design System Team",
+    "name": "newspaper",
+    "tags": [
+      "news",
+      "press",
+      "journalism",
+      "media",
+      "article",
+      "headlines",
+      "broadsheet",
+      "publication"
     ]
   },
   {
@@ -9330,6 +9589,23 @@
       "code",
       "function",
       "template"
+    ]
+  },
+  {
+    "category": "Objects",
+    "description": "",
+    "figmaName": "Office Chair",
+    "filename": "wd-icon-office-chair.svg",
+    "maintainer": "Canvas Design System Team",
+    "name": "office-chair",
+    "tags": [
+      "desk chair",
+      "seating",
+      "swivel chair",
+      "furniture",
+      "workspace",
+      "ergonomic",
+      "task chair"
     ]
   },
   {
@@ -9598,6 +9874,24 @@
       "media control",
       "small",
       "pause"
+    ]
+  },
+  {
+    "category": "Objects",
+    "description": "",
+    "figmaName": "Paw",
+    "filename": "wd-icon-paw.svg",
+    "maintainer": "Canvas Design System Team",
+    "name": "paw",
+    "tags": [
+      "pet",
+      "animal",
+      "dog",
+      "cat",
+      "paw print",
+      "veterinary",
+      "wildlife",
+      "footprint"
     ]
   },
   {
@@ -10451,6 +10745,24 @@
     ]
   },
   {
+    "category": "Core",
+    "description": "",
+    "figmaName": "Recycle",
+    "filename": "wd-icon-recycle.svg",
+    "maintainer": "Canvas Design System Team",
+    "name": "recycle",
+    "tags": [
+      "eco",
+      "sustainability",
+      "green",
+      "reuse",
+      "waste",
+      "environment",
+      "reduce",
+      "circular"
+    ]
+  },
+  {
     "author": "",
     "category": "Chart Visuals",
     "description": "",
@@ -11004,6 +11316,24 @@
     ]
   },
   {
+    "category": "Files & Docs",
+    "description": "",
+    "figmaName": "Scroll",
+    "filename": "wd-icon-scroll.svg",
+    "maintainer": "Canvas Design System Team",
+    "name": "scroll",
+    "tags": [
+      "document",
+      "parchment",
+      "manuscript",
+      "history",
+      "ancient",
+      "decree",
+      "roll",
+      "legal document"
+    ]
+  },
+  {
     "author": "",
     "category": "Core",
     "description": "",
@@ -11122,6 +11452,24 @@
     "tags": [
       "social media",
       "link"
+    ]
+  },
+  {
+    "category": "Objects",
+    "description": "",
+    "figmaName": "Shield",
+    "filename": "wd-icon-shield.svg",
+    "maintainer": "Canvas Design System Team",
+    "name": "shield",
+    "tags": [
+      "security",
+      "protection",
+      "safety",
+      "defense",
+      "guard",
+      "privacy",
+      "secure",
+      "insurance"
     ]
   },
   {
@@ -12565,6 +12913,24 @@
     ]
   },
   {
+    "category": "Objects",
+    "description": "",
+    "figmaName": "Tooth",
+    "filename": "wd-icon-tooth.svg",
+    "maintainer": "Canvas Design System Team",
+    "name": "tooth",
+    "tags": [
+      "dental",
+      "dentist",
+      "teeth",
+      "molar",
+      "smile",
+      "orthodontic",
+      "benefits",
+      "health"
+    ]
+  },
+  {
     "author": "",
     "category": "Mobile App",
     "description": "",
@@ -13075,6 +13441,24 @@
       "window",
       "link",
       "internet"
+    ]
+  },
+  {
+    "category": "Core",
+    "description": "",
+    "figmaName": "Webpage Code",
+    "filename": "wd-icon-webpage-code.svg",
+    "maintainer": "Canvas Design System Team",
+    "name": "webpage-code",
+    "tags": [
+      "html",
+      "developer",
+      "markup",
+      "website code",
+      "web development",
+      "source code",
+      "frontend",
+      "browser code"
     ]
   },
   {
