@@ -4948,14 +4948,7 @@
     "maintainer": "Canvas Design System Team",
     "name": "comment-question",
     "tags": [
-      "help",
-      "faq",
-      "support",
-      "query",
-      "inquiry",
-      "ask",
-      "feedback bubble",
-      "chat help"
+      "bubble"
     ]
   },
   {
