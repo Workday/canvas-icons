@@ -4941,21 +4941,14 @@
     ]
   },
   {
-    "category": "Core",
+    "category": "Objects",
     "description": "",
     "figmaName": "Comment Question",
     "filename": "wd-icon-comment-question.svg",
     "maintainer": "Canvas Design System Team",
     "name": "comment-question",
     "tags": [
-      "help",
-      "faq",
-      "support",
-      "query",
-      "inquiry",
-      "ask",
-      "feedback bubble",
-      "chat help"
+      "bubble"
     ]
   },
   {
